@@ -35,7 +35,7 @@ int main(){
   for (int i=0; i<=len; i++){
       s.name[i]=temp[i];
   }
-
+  printf("DATA");
   printf("Roll: ");
   scanf("%d", &s.roll_no);
 
